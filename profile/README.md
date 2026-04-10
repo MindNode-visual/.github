@@ -1,7 +1,7 @@
 # MindNode – Minimalist Mind Mapping Hub
 
 <div align="center">
-  <img src="[https://img.gta5-mods.com/.png](https://9to5mac.com/wp-content/uploads/sites/6/2022/04/mindnode-update.jpg?quality=82&strip=all)" alt="MindNode Logo"/>
+  <img src="https://9to5mac.com/wp-content/uploads/sites/6/2022/04/mindnode-update.jpg?quality=82&strip=all" alt="MindNode Logo"/>
 </div>
 
 **Optimize your idea structuring workflow with expert resources for MindNode visual mapping and minimalist design integration.**
